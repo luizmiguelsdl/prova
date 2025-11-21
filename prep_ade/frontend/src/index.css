@@ -1,0 +1,69 @@
+/* Box sizing universal */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display roles */
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+/* Body padrão */
+body {
+  line-height: 1;
+  background: #fff;
+  color: #000;
+}
+
+/* Listas */
+ol, ul {
+  list-style: none;
+}
+
+/* Citações */
+blockquote, q {
+  quotes: none;
+}
+
+blockquote::before, blockquote::after,
+q::before, q::after {
+  content: '';
+}
+
+/* Tabelas */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* Links e imagens */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Formulários */
+input, button, textarea, select {
+  font: inherit;
+  background: none;
+  outline: none;
+  border: none;
+}
+
+/* Botões */
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+}
